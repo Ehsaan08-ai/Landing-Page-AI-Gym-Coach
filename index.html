@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Gym Coach — Real-time AI-Powered Fitness Coaching</title>
+  <meta name="description" content="Transform your workouts with real-time pose detection and AI voice coaching. Track squats, shoulder presses, bicep curls and more through your webcam." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== Floating Ambient Glows ===== -->
+  <div class="glow-orb glow-orb-1" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-2" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        🏋️ <span>AI&nbsp;Gym&nbsp;<span class="cyan">Coach</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#showcase">App Preview</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#tech">Built With</a></li>
+      </ul>
+
+      <a href="https://github.com/Ehsaan08-ai/AI-GYM-COACH-.git" target="_blank" rel="noopener" class="nav-cta" id="nav-github-btn">
+        <!-- GitHub icon -->
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        View on GitHub
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="img/hero-bg.png" alt="" aria-hidden="true" />
+    </div>
+
+    <div class="container">
+      <div class="hero-badge">
+        <span class="badge">⚡ AI-Powered Fitness</span>
+      </div>
+
+      <h1>
+        Your Personal<br />
+        <span class="gradient-text">AI Gym Coach</span>
+      </h1>
+
+      <p class="hero-sub">
+        Experience the future of fitness — real-time pose detection and proactive
+        AI voice coaching through your webcam. Perfect form, every rep.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://real-time-ai-gym-coach.streamlit.app/" target="_blank" rel="noopener" class="btn-primary" id="hero-cta-primary">
+          <!-- Play icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Start Training Now
+        </a>
+        <a href="#features" class="btn-secondary" id="hero-cta-secondary">
+          Explore Features
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-value">30+</div>
+          <div class="stat-label">Joint Points Tracked</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">Real‑time</div>
+          <div class="stat-label">Pose Detection</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">Voice</div>
+          <div class="stat-label">AI Coaching</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features-header reveal">
+        <span class="section-label">Features</span>
+        <h2 class="section-title">Train Smarter, Not Harder</h2>
+        <p class="section-subtitle">
+          Our AI-powered system watches your form in real-time and coaches you
+          through every exercise with precision feedback.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card reveal" id="feature-pose">
+          <div class="feature-icon">
+            <!-- Crosshair icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/>
+            </svg>
+          </div>
+          <h3>Real-time Pose Detection</h3>
+          <p>
+            Leveraging MediaPipe and computer vision, we track 30+ body joint
+            points through your webcam with sub-frame latency. No wearables
+            needed.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card reveal" id="feature-voice">
+          <div class="feature-icon">
+            <!-- Mic/Voice icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/>
+            </svg>
+          </div>
+          <h3>AI Voice Coaching</h3>
+          <p>
+            Get instant vocal feedback on your form. The AI proactively
+            motivates you, corrects your posture, and keeps you pushing
+            through every set.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card reveal" id="feature-tracking">
+          <div class="feature-icon">
+            <!-- Activity/Chart icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Workout Tracking</h3>
+          <p>
+            Automated rep counting, set management, and progress analytics.
+            View your full workout history with detailed stats on exercises,
+            reps, and duration.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card reveal" id="feature-exercises">
+          <div class="feature-icon">
+            <!-- Dumbbell icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5h11M6 12h12M2 8v8M6 6v12M18 6v12M22 8v8"/>
+            </svg>
+          </div>
+          <h3>Multiple Exercises</h3>
+          <p>
+            Supports squats, shoulder press, bicep curls and more. Each
+            exercise has custom detection algorithms tuned for perfect
+            form analysis.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="feature-card reveal" id="feature-progress">
+          <div class="feature-icon">
+            <!-- Progress/Bar chart icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </div>
+          <h3>Progress Dashboard</h3>
+          <p>
+            Set target reps and sets, then watch your progress bar fill in
+            real-time. Stay motivated with visual feedback as you crush
+            every goal.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card reveal" id="feature-privacy">
+          <div class="feature-icon">
+            <!-- Shield icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>100% Private</h3>
+          <p>
+            All processing happens locally on your machine. Your webcam feed
+            never leaves your device. Train with confidence and total privacy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APP SHOWCASE ===== -->
+  <section class="showcase" id="showcase">
+    <div class="container">
+      <div class="showcase-header reveal">
+        <span class="section-label">App Preview</span>
+        <h2 class="section-title">See It in Action</h2>
+        <p class="section-subtitle">
+          From login to live coaching — here's what your AI-powered workout
+          session looks like.
+        </p>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="showcase-card reveal" id="showcase-login">
+          <img src="img/Screenshot 2026-05-09 161458.png" alt="AI Gym Coach login screen with username input and dark theme" loading="lazy" />
+          <div class="showcase-card-body">
+            <h4>Quick Login</h4>
+            <p>Enter your username and jump straight into training.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card reveal" id="showcase-workout">
+          <img src="img/Screenshot 2026-05-09 161523.png" alt="AI Gym Coach workout plan interface showing exercise selection, sets, reps and workout history" loading="lazy" />
+          <div class="showcase-card-body">
+            <h4>Workout Planner</h4>
+            <p>Pick your exercise, set targets, and review history.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card reveal" id="showcase-coaching">
+          <img src="img/Screenshot 2026-05-09 161551.png" alt="AI Gym Coach live session showing real-time coaching, progress tracking, and camera view" loading="lazy" />
+          <div class="showcase-card-body">
+            <h4>Live AI Coaching</h4>
+            <p>Real-time voice feedback and rep tracking during your workout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="how-header reveal">
+        <span class="section-label">How It Works</span>
+        <h2 class="section-title">Start in 3 Simple Steps</h2>
+        <p class="section-subtitle">
+          No complicated setup, no wearables, no subscriptions. Just you,
+          your webcam, and world-class AI coaching.
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal" id="step-1">
+          <div class="step-number">1</div>
+          <h3>Enable Your Webcam</h3>
+          <p>
+            Grant camera access and the AI instantly calibrates to your
+            body and environment.
+          </p>
+        </div>
+
+        <div class="step reveal" id="step-2">
+          <div class="step-number">2</div>
+          <h3>Choose Your Exercise</h3>
+          <p>
+            Select from squats, shoulder press, bicep curls and more.
+            Set your target reps and sets.
+          </p>
+        </div>
+
+        <div class="step reveal" id="step-3">
+          <div class="step-number">3</div>
+          <h3>Get Real-time Feedback</h3>
+          <p>
+            Start exercising and receive instant AI voice coaching,
+            rep counting, and form corrections.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH STACK ===== -->
+  <section class="tech-stack" id="tech">
+    <div class="container">
+      <div class="tech-header reveal">
+        <span class="section-label">Built With</span>
+        <h2 class="section-title" style="font-size: 32px;">Powered by Cutting-Edge Technology</h2>
+      </div>
+
+      <div class="tech-logos reveal">
+        <div class="tech-item">
+          <div class="tech-icon">
+            <!-- Python -->
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.68H3.23l-.21-.03-.28-.07-.34-.12-.37-.17-.38-.22-.36-.27-.33-.32-.27-.35-.2-.36-.15-.36-.1-.34-.07-.31-.04-.27-.02-.21V11.54l.02-.21.04-.28.07-.34.11-.38.16-.38.2-.35.26-.31.31-.28.35-.23.37-.2.38-.15.37-.12.35-.08.32-.05.28-.03.25-.02h.22l.03-.01h2.62l.74-.03.63-.07.53-.11.44-.16.36-.2.29-.25.22-.3.16-.35.11-.41.05-.47V3.37l.04-.27.07-.33.12-.37.16-.37.22-.36.26-.33.32-.29.36-.24.4-.2.43-.16.45-.12.47-.08.49-.05.5-.02h.52l.54.01.54.03.55.06.55.09.55.12.54.16.53.2.52.23.5.27.49.31.47.35.44.39.42.44.39.48.36.53.33.57.3.62.28.67.25.72.22.77.19.83.16.88.13.94.1 1 .07 1.05.05 1.1.02 1.17V8.5l-.02 1.09-.05 1.03-.08.96-.11.9-.15.83-.18.76-.22.68-.25.62-.29.55-.32.49-.36.43-.39.38-.42.32-.45.27-.48.22-.5.17-.53.13-.55.09-.57.05-.59.02H14.25zm-3.5 10.17l-.26.04-.22.07-.18.11-.14.15-.11.18-.08.2-.04.22-.02.22v3.71l.01.22.03.23.07.22.11.2.15.17.19.14.22.1.25.07.28.04.3.01.33-.01.36-.03.38-.06.4-.08.42-.12.42-.15.43-.18.42-.22.41-.25.39-.28.37-.32.34-.35.31-.38.28-.41.25-.45.22-.48.19-.52.16-.56.13-.59.1-.63.08-.68.05-.72.03-.77.01-.82-.01-.84-.03-.84-.05-.83-.08-.8-.1-.76-.14-.71-.17-.66-.2-.6-.24-.55-.27-.5-.31-.44-.34-.39-.37-.33-.4-.28-.42-.23-.44-.18-.46-.13-.47-.08-.49-.04-.5-.01-.51.02-.52.06-.52.1-.51.14-.5.19-.49.24-.47.28-.45.33-.42.38-.39.44-.36.49-.33.55-.3.6-.27.66-.24.72-.21.78-.18.84-.15.9-.12.97-.09 1.04-.06 1.1-.04 1.18v5.84z"/></svg>
+          </div>
+          <span>Python</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon">🎯</div>
+          <span>MediaPipe</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon">📊</div>
+          <span>Streamlit</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon">👁️</div>
+          <span>OpenCV</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon">🗣️</div>
+          <span>Text-to-Speech</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon">🗄️</div>
+          <span>SQLite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>Ready to Transform<br />Your Workouts?</h2>
+        <p>
+          Open source, free to use, and built for anyone who wants to
+          train with perfect form. Start your AI-powered fitness journey today.
+        </p>
+        <a href="https://real-time-ai-gym-coach.streamlit.app/" target="_blank" rel="noopener" class="btn-primary" id="hero-cta-primary">
+          Get Started — It's Free
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-left">
+        <span>🏋️</span>
+        <span>© 2026 AI Gym Coach. Built with ❤️ and AI.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/Ehsaan08-ai/AI-GYM-COACH-.git" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ===== JavaScript — Scroll Animations & Mobile Nav ===== -->
+  <script>
+    // Reveal-on-scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Mobile hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Navbar background on scroll
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 60) {
+        nav.style.background = 'rgba(10,10,15,0.92)';
+      } else {
+        nav.style.background = 'rgba(10,10,15,0.70)';
+      }
+    });
+  </script>
+</body>
+</html>
